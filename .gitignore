@@ -1,0 +1,19 @@
+# Local secrets
+/env/*.env
+/src/.env
+/src/.env.*
+!/src/.env.example
+
+# Generated application and frontend dependencies
+/src/vendor/
+/src/node_modules/
+/src/public/build/
+/src/storage/logs/*.log
+/src/bootstrap/cache/*.php
+
+# Local editor and OS files
+.DS_Store
+*.swp
+
+# Generated local tooling state
+/.github/modernize/.runtime/

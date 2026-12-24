@@ -1,0 +1,16 @@
+.git
+**/.git
+**/.DS_Store
+**/.env
+**/.env.*
+**/node_modules
+**/vendor
+**/public/build
+env/
+src/storage/app/private/**
+src/storage/app/public/**
+src/storage/framework/cache/**
+src/storage/framework/sessions/**
+src/storage/framework/testing/**
+src/storage/framework/views/**
+src/storage/logs/**
